@@ -1,7 +1,7 @@
 # XiloAdventures - Guia Completa
 
 <p align="center">
-  <img src="XiloAdventures.Wpf.Common/Assets/logo.png" alt="XiloAdventures Logo" width="400"/>
+  <img src="logo.png" alt="XiloAdventures Logo" width="200"/>
 </p>
 
 <p align="center">
